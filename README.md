@@ -339,7 +339,7 @@ npm install
 npm run dev
 ```
 
-The dashboard will be available at `http://localhost:5173`.
+The dashboard will be available at `http://localhost:3000` (configured with reverse-proxy routing to `http://localhost:8080` for `/api`, `/actuator`, `/swagger-ui`, and `/v3/api-docs`).
 
 ---
 
